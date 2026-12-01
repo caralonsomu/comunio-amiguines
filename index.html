@@ -354,6 +354,17 @@
       </div>
 
       <div class="card">
+        <h2>Histórico de Bizum</h2>
+        <div class="sub">Cada ingreso de Bizum con la fecha y hora en la que se anotó en la web (no necesariamente la del pago en sí). Los importes anotados antes de existir este registro aparecen al final, sin fecha. Un importe en rojo es una corrección a la baja.</div>
+        <div class="table-scroll">
+          <table class="data" id="tbl-bizum-hist">
+            <thead><tr><th>Fecha</th><th>Equipo</th><th class="num">Importe</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
         <h2>El bote del grupo (para el viaje de fin de temporada)</h2>
         <div class="sub">Son <strong>dos botes independientes que no se mezclan ni se suman</strong>: el de la temporada pasada es de los equipos que ya estaban entonces, y el de esta temporada es de los 8 equipos actuales — incluida <strong>Maravilla F.C.</strong>, que se incorporó este año y no formó parte del bote anterior. El bote de esta temporada suma tanto lo liquidado de la clasificación como los Bizum aportados.</div>
 
@@ -416,322 +427,331 @@
 
       <div class="card">
         <h2>⚽ Datos de jugadores de LaLiga</h2>
-        <div class="sub">Información real de LaLiga EA Sports (Primera División) 2026/27 — solo los 20 equipos de Primera — recopilada de webs de Biwenger/fantasy (analiticafantasy.com, jornadaperfecta.com, futbolfantasy.com, comuniate.com). Los precios de "Chollos" son el valor de mercado <strong>dentro de Biwenger</strong>, no el valor real de fichaje. Los puntos son los de Biwenger (Diario AS).</div>
-        <div class="update-chip">📅 Foto fija tomada el <strong>07/10/2026</strong>, antes de la jornada 8 (vie 9 – lun 12 de octubre)</div>
-        <p style="font-size:13px; color:var(--muted); margin-top:12px; line-height:1.55;">Esta pestaña <strong>no se actualiza sola</strong>: cuando queráis los datos al día, pedidme "actualiza Jugadores". Ojo: el <strong>Levante–Athletic de la J6 está aplazado al 21/10</strong>, así que sus jugadores solo llevan 6 partidos.</p>
+        <div class="sub">Información real de LaLiga EA Sports (Primera División) 2026/27 — solo los 20 equipos de Primera — recopilada de webs de Biwenger/fantasy (analiticafantasy.com, jornadaperfecta.com, futbolfantasy.com, comuniate.com) y de laliga.com. Los precios de "Chollos" son el valor de mercado <strong>dentro de Biwenger</strong>, no el valor real de fichaje. Los puntos son los de Biwenger (Diario AS).</div>
+        <div class="update-chip">📅 Foto fija tomada el <strong>01/12/2026</strong>, antes de la jornada 15 (vie 4 – lun 7 de diciembre)</div>
+        <p style="font-size:13px; color:var(--muted); margin-top:12px; line-height:1.55;">Esta pestaña <strong>no se actualiza sola</strong>: cuando queráis los datos al día, pedidme "actualiza Jugadores". Ojo: por la Supercopa, <strong>Real Sociedad–Real Madrid y Barcelona–Atlético (partidos de la J23) se juegan el miércoles 2/12</strong>, antes de la J15. Las bajas, sanciones y onces de esos cuatro equipos pueden cambiar después del miércoles.</p>
       </div>
 
       <div class="card">
         <h2>💰 Chollos (calidad-precio en Biwenger)</h2>
-        <div class="sub">Jugadores de Primera baratos <strong>en Biwenger</strong> que rinden por encima de su precio. Precios de hoy (el mercado subió mucho en el parón). "–" = no jugó esa jornada.</div>
+        <div class="sub">Jugadores de Primera baratos <strong>en Biwenger</strong> que rinden por encima de su precio. Precios de hoy a las 09:09. Puntos de J12, J13 y J14 ("–" = no jugó).</div>
         <div class="table-scroll">
           <table class="data mini-table">
-            <thead><tr><th>Jugador</th><th>Equipo</th><th>Pos.</th><th class="num">Precio Biwenger</th><th class="num">Pts J5/J6/J7</th><th>Por qué</th></tr></thead>
+            <thead><tr><th>Jugador</th><th>Equipo</th><th>Pos.</th><th class="num">Precio Biwenger</th><th class="num">Pts J12/J13/J14</th><th>Por qué</th></tr></thead>
             <tbody>
-              <tr><td>Johnny Cardoso</td><td>Atlético</td><td>MED</td><td class="num">3,13M€</td><td class="num">6/10/6</td><td>Pasó de suplente a titular tras el derbi</td></tr>
-              <tr><td>Aarón Mayol</td><td>Valencia</td><td>DEF*</td><td class="num">3,10M€</td><td class="num">–/6/10</td><td>Dos titularidades y un gol</td></tr>
-              <tr><td>Ilias Akhomach</td><td>Villarreal</td><td>DEL</td><td class="num">3,53M€</td><td class="num">–/6/10</td><td>Dos titularidades seguidas con dos asistencias</td></tr>
-              <tr><td>Adrià Pedrosa <span class="ptag warn">duda J8</span></td><td>Rayo</td><td>DEF</td><td class="num">3,08M€</td><td class="num">2/11/6</td><td>Lateral titular que suma gol y puntos</td></tr>
-              <tr><td>Gabriel Suazo</td><td>Sevilla</td><td>DEF</td><td class="num">2,98M€</td><td class="num">6/6/6</td><td>Capitán y titular fijo (630')</td></tr>
-              <tr><td>Peter Gulácsi</td><td>Villarreal</td><td>POR</td><td class="num">2,33M€</td><td class="num">10/2/2</td><td>Portero titular más barato; visita al Real Madrid</td></tr>
-              <tr><td>Fer Niño</td><td>Elche</td><td>DEL</td><td class="num">6,19M€</td><td class="num">2/9/16</td><td>5 goles y precio en subida</td></tr>
-              <tr><td>Natan</td><td>Betis</td><td>DEF</td><td class="num">5,35M€</td><td class="num">11/6/6</td><td>Cuatro jornadas seguidas puntuando</td></tr>
+              <tr><td>Copete</td><td>Valencia</td><td>DEF</td><td class="num">1,46M€</td><td class="num">–/15/6</td><td>Volvió de lesión; titularidad al 70%</td></tr>
+              <tr><td>Javi Morcillo</td><td>Elche</td><td>MED</td><td class="num">1,68M€</td><td class="num">6/6/6</td><td>Regular y con precio muy bajo; titular casi fijo</td></tr>
+              <tr><td>Isi Palazón</td><td>Rayo</td><td>DEL</td><td class="num">2,20M€</td><td class="num">6/6/6</td><td>Regular, titularidad al 70%</td></tr>
+              <tr><td>Iker Luque</td><td>Racing</td><td>DEL</td><td class="num">2,20M€</td><td class="num">13/10/2</td><td>Dos jornadas con dos cifras; titularidad al 80%</td></tr>
+              <tr><td>Antonio Blanco</td><td>Alavés</td><td>MED</td><td class="num">2,61M€</td><td class="num">6/6/6</td><td>Regular, titular casi fijo (90%)</td></tr>
+              <tr><td>Pablo García <span class="ptag warn">titularidad dudosa</span></td><td>Racing</td><td>DEL</td><td class="num">3,15M€</td><td class="num">10/6/16</td><td>Doblete ante el Levante; sube de precio</td></tr>
+              <tr><td>Ángel Pérez</td><td>Alavés</td><td>MED</td><td class="num">3,29M€</td><td class="num">2/9/13</td><td>Tendencia al alza; disponible para la J15</td></tr>
+              <tr><td>De Frutos</td><td>Rayo</td><td>DEL</td><td class="num">4,50M€</td><td class="num">6/6/9</td><td>Marcó el gol de la victoria ante el Betis</td></tr>
+              <tr><td>Gerard Martín</td><td>Barcelona</td><td>DEF</td><td class="num">5,29M€</td><td class="num">6/15/6</td><td>Se beneficia de la lesión de De Jong</td></tr>
             </tbody>
           </table>
         </div>
-        <div style="font-size:13px; font-weight:800; color:var(--pitch); margin:16px 0 4px;">Rentables, pero no baratos</div>
-        <div class="player-list">
-          <div class="player-row"><span class="pname">Alberto Moleiro</span><span class="pmeta">Villarreal · MED · 8,92M€ · 2/14/14</span></div>
-          <div class="player-row"><span class="pname">Jonathan David</span><span class="pmeta">Atlético · DEL · 10,52M€ · 9/13/9</span></div>
-          <div class="player-row"><span class="pname">Kenan Adeyemi</span><span class="pmeta">Barcelona · DEL · 11,11M€ · 13/10/6</span></div>
-          <div class="player-row"><span class="pname">Rodri</span><span class="pmeta">Barcelona · MED · 15,55M€ · 6/6/10</span></div>
-          <div class="player-row"><span class="pname">Álex Grimaldo</span><span class="pmeta">Atlético · DEF · 6,04M€ · 9/6/9</span><span class="ptag warn">duda J8</span></div>
-        </div>
-        <div class="source-note">Precios y puntos: <a href="https://www.analiticafantasy.com/biwenger/estadisticas/diario-as" target="_blank" rel="noopener">analiticafantasy.com</a>. Recomendaciones: artículos de chollos de <a href="https://www.jornadaperfecta.com/blog/chollos-delanteros-paron-septiembre-26/" target="_blank" rel="noopener">jornadaperfecta.com</a> y <a href="https://www.comuniate.com/noticias/38125/chollos-biwenger-especial-paron" target="_blank" rel="noopener">comuniate.com</a>. *Mayol figura como defensa en Biwenger. Con una sola fuente y menos respaldo: Osorio (Elche), Tsitaishvili (Rayo), Pablo Durán (Celta) y Aitor Fernández (Osasuna).</div>
+        <div class="source-note">Precios: <a href="https://www.futbolfantasy.com/analytics/biwenger/mercado" target="_blank" rel="noopener">futbolfantasy.com</a> (01/12, 09:09). Puntos: <a href="https://www.analiticafantasy.com/puntuaciones-biwenger/diario-as/2026/14" target="_blank" rel="noopener">analiticafantasy.com</a>. Motivos: <a href="https://www.jornadaperfecta.com/blog/chollos-fantasy-biwenger-j15-laliga-26-27/" target="_blank" rel="noopener">jornadaperfecta.com — chollos J15</a> (30/11). Los candidatos sin artículo que los cite (Luque, Ángel Pérez, Palazón, Blanco, Morcillo) salen solo de los datos de precio, puntos y titularidad. Sobre Pablo García, FútbolFantasy le da un 50% de titularidad y Jornada Perfecta lo ve suplente; su equipo (Racing) lo confirman dos fuentes, aunque una API lo lista en el Betis.</div>
       </div>
 
       <div class="card">
-        <h2>🔥 En forma (últimas 3 jornadas: J5+J6+J7)</h2>
+        <h2>🔥 En forma (últimas 3 jornadas: J12+J13+J14)</h2>
         <div class="sub">Jugadores de Primera con más puntos acumulados en las últimas 3 jornadas. La suma la hemos hecho nosotros a partir de los puntos de cada jornada.</div>
         <div class="table-scroll">
           <table class="data mini-table">
-            <thead><tr><th>Jugador</th><th>Equipo</th><th>Pos.</th><th class="num">J5</th><th class="num">J6</th><th class="num">J7</th><th class="num">Total</th></tr></thead>
+            <thead><tr><th>Jugador</th><th>Equipo</th><th>Pos.</th><th class="num">J12</th><th class="num">J13</th><th class="num">J14</th><th class="num">Total</th></tr></thead>
             <tbody>
-              <tr><td>Raphinha <span class="ptag warn">duda J8</span></td><td>Barcelona</td><td>DEL</td><td class="num">10</td><td class="num">19</td><td class="num">19</td><td class="num"><strong>48</strong></td></tr>
-              <tr><td>Lamine Yamal</td><td>Barcelona</td><td>DEL</td><td class="num">16</td><td class="num">9</td><td class="num">10</td><td class="num"><strong>35</strong></td></tr>
-              <tr><td>Jonathan David</td><td>Atlético</td><td>DEL</td><td class="num">9</td><td class="num">13</td><td class="num">9</td><td class="num"><strong>31</strong></td></tr>
-              <tr><td>Alberto Moleiro</td><td>Villarreal</td><td>MED</td><td class="num">2</td><td class="num">14</td><td class="num">14</td><td class="num"><strong>30</strong></td></tr>
-              <tr><td>Kenan Adeyemi</td><td>Barcelona</td><td>DEL</td><td class="num">13</td><td class="num">10</td><td class="num">6</td><td class="num"><strong>29</strong></td></tr>
-              <tr><td>Fer Niño</td><td>Elche</td><td>DEL</td><td class="num">2</td><td class="num">9</td><td class="num">16</td><td class="num"><strong>27</strong></td></tr>
-              <tr><td>Roberto Fernández</td><td>Espanyol</td><td>DEL</td><td class="num">16</td><td class="num">9</td><td class="num">2</td><td class="num"><strong>27</strong></td></tr>
-              <tr><td>Yassir Zabiri <span class="ptag warn">apercibido</span></td><td>Racing</td><td>DEL</td><td class="num">16</td><td class="num">9</td><td class="num">2</td><td class="num"><strong>27</strong></td></tr>
+              <tr><td>Yassir Zabiri <span class="ptag warn">apercibido</span></td><td>Racing</td><td>DEL</td><td class="num">13</td><td class="num">16</td><td class="num">13</td><td class="num"><strong>42</strong></td></tr>
+              <tr><td>Pablo García</td><td>Racing</td><td>DEL</td><td class="num">10</td><td class="num">6</td><td class="num">16</td><td class="num"><strong>32</strong></td></tr>
+              <tr><td>Nico Williams</td><td>Athletic</td><td>DEL</td><td class="num">9</td><td class="num">6</td><td class="num">13</td><td class="num"><strong>28</strong></td></tr>
+              <tr><td>Gerard Martín</td><td>Barcelona</td><td>DEF</td><td class="num">6</td><td class="num">15</td><td class="num">6</td><td class="num"><strong>27</strong></td></tr>
+              <tr><td>Jude Bellingham</td><td>Real Madrid</td><td>MED</td><td class="num">10</td><td class="num">14</td><td class="num">3</td><td class="num"><strong>27</strong></td></tr>
+              <tr><td>Arda Güler</td><td>Real Madrid</td><td>MED</td><td class="num">14</td><td class="num">6</td><td class="num">6</td><td class="num"><strong>26</strong></td></tr>
+              <tr><td>Pedri</td><td>Barcelona</td><td>MED</td><td class="num">6</td><td class="num">10</td><td class="num">10</td><td class="num"><strong>26</strong></td></tr>
+              <tr><td>Lamine Yamal</td><td>Barcelona</td><td>DEL</td><td class="num">6</td><td class="num">6</td><td class="num">13</td><td class="num"><strong>25</strong></td></tr>
             </tbody>
           </table>
         </div>
-        <div class="source-note">Fuente: puntos Biwenger "Diario AS" de analiticafantasy.com (<a href="https://www.analiticafantasy.com/puntuaciones-biwenger/diario-as/2026/5" target="_blank" rel="noopener">J5</a>, <a href="https://www.analiticafantasy.com/puntuaciones-biwenger/diario-as/2026/6" target="_blank" rel="noopener">J6</a>, <a href="https://www.analiticafantasy.com/puntuaciones-biwenger/diario-as/2026/7" target="_blank" rel="noopener">J7</a>). Equipo contrastado con una segunda fuente en todos menos Yamal; que el "Roberto" del Espanyol sea Roberto Fernández lo damos por supuesto. Les siguen Álvaro Valles (Betis, 26) y Diomande (Real Madrid, 26).</div>
+        <div class="source-note">Fuente: puntos Biwenger "Diario AS" de analiticafantasy.com (<a href="https://www.analiticafantasy.com/puntuaciones-biwenger/diario-as/2026/12" target="_blank" rel="noopener">J12</a>, <a href="https://www.analiticafantasy.com/puntuaciones-biwenger/diario-as/2026/13" target="_blank" rel="noopener">J13</a>, <a href="https://www.analiticafantasy.com/puntuaciones-biwenger/diario-as/2026/14" target="_blank" rel="noopener">J14</a>). Equipos confirmados con una segunda fuente. Iker Luque (Racing) también suma 25 y empata en el 8.º puesto. En la J14 esa web aún no había publicado los puntos de Getafe y Espanyol (el 0-0 del lunes), así que sus jugadores solo suman J12 y J13; es poco probable que cambie este top 8.</div>
       </div>
 
       <div class="card">
         <h2>🚑 Lesionados</h2>
-        <div class="sub">Bajas largas y dudas para la jornada 8, por equipo. Las webs a veces discrepan en los plazos de vuelta: damos el de FutbolFantasy y avisamos cuando difiere.</div>
-        <div style="font-size:13px; font-weight:800; color:var(--pitch); margin:14px 0 4px;">Bajas largas o confirmadas</div>
+        <div class="sub">Bajas largas y dudas para la jornada 15, por equipo. Las webs a veces discrepan en los plazos de vuelta: damos el de FutbolFantasy y avisamos cuando otra fuente difiere de forma importante.</div>
+        <div style="font-size:13px; font-weight:800; color:var(--pitch); margin:14px 0 4px;">Bajas</div>
         <div class="player-list">
-          <div class="player-row"><span class="pname">Alavés</span><span class="pmeta">Garcés y Mikel Rodríguez (cruzado, hasta abril) · Koski (cuádriceps, hasta principios de noviembre)</span></div>
-          <div class="player-row"><span class="pname">Athletic</span><span class="pmeta">Nico Williams (hasta finales de octubre) · Eguíluz (hasta enero)</span></div>
-          <div class="player-row"><span class="pname">Barcelona</span><span class="pmeta">Christensen (hasta noviembre) · Bardghji (hasta marzo) · De Jong (hasta finales de octubre)</span></div>
-          <div class="player-row"><span class="pname">Betis</span><span class="pmeta">Junior Firpo (hasta finales de octubre)</span></div>
-          <div class="player-row"><span class="pname">Celta</span><span class="pmeta">Starfelt (hasta mediados de noviembre) · Miguel Román (hasta principios de noviembre) · El-Abdellaoui (baja en J8)</span></div>
-          <div class="player-row"><span class="pname">Deportivo</span><span class="pmeta">Casadó (hasta mediados de diciembre) · Aubameyang (menisco, hasta principios de noviembre)</span></div>
-          <div class="player-row"><span class="pname">Espanyol</span><span class="pmeta">Kike García (hasta diciembre)</span></div>
-          <div class="player-row"><span class="pname">Getafe</span><span class="pmeta">Juanmi (hasta noviembre) · Uche (cruzado y menisco, hasta mayo de 2027)</span></div>
-          <div class="player-row"><span class="pname">Málaga</span><span class="pmeta">Lobete (cruzado, hasta abril) · Ochoa (hasta enero)</span></div>
-          <div class="player-row"><span class="pname">Osasuna</span><span class="pmeta">Herrando (hasta noviembre) · Raúl Moro (hasta mediados de octubre)</span></div>
-          <div class="player-row"><span class="pname">Rayo</span><span class="pmeta">Batalla (hasta enero)</span></div>
-          <div class="player-row"><span class="pname">Real Madrid</span><span class="pmeta">Asencio (hasta diciembre) · Rodrygo (hasta noviembre–diciembre) · Mendy (hasta octubre)</span></div>
-          <div class="player-row"><span class="pname">Real Sociedad</span><span class="pmeta">Odriozola (hasta octubre–noviembre)</span></div>
-          <div class="player-row"><span class="pname">Sevilla</span><span class="pmeta">Marcão (hasta principios de noviembre)</span></div>
-          <div class="player-row"><span class="pname">Valencia</span><span class="pmeta">Canós y Diego López (hasta diciembre) · Sadiq (hasta mediados de noviembre)</span></div>
+          <div class="player-row"><span class="pname">Alavés</span><span class="pmeta">Garcés (cruzado, hasta abril) · Mikel Rodríguez (cruzado) · Novoa (isquios, hasta mediados de diciembre)</span></div>
+          <div class="player-row"><span class="pname">Athletic</span><span class="pmeta">Guruzeta (cruzado, hasta mayo) · Egiluz (hasta enero)</span></div>
+          <div class="player-row"><span class="pname">Atlético</span><span class="pmeta">Sørloth (baja confirmada para el 2/12; otra fuente dice hasta 2027) · Lookman (hasta principios de diciembre)</span></div>
+          <div class="player-row"><span class="pname">Barcelona</span><span class="pmeta">Bardghji (hasta marzo) · De Jong (hasta principios de enero; otra fuente dice hasta 2027) · Espart (hasta mediados de diciembre)</span></div>
+          <div class="player-row"><span class="pname">Celta</span><span class="pmeta">Jairo Noriega (cruzado, toda la temporada; solo una fuente)</span></div>
+          <div class="player-row"><span class="pname">Elche</span><span class="pmeta">Rubén Sánchez (hasta mediados de diciembre)</span></div>
+          <div class="player-row"><span class="pname">Espanyol</span><span class="pmeta">Calatrava (cruzado, hasta junio) · Kike García (hasta diciembre)</span></div>
+          <div class="player-row"><span class="pname">Getafe</span><span class="pmeta">Uche (cruzado, hasta mayo de 2027) · Juanmi (plazo sin confirmar)</span></div>
+          <div class="player-row"><span class="pname">Levante</span><span class="pmeta">Manu Sánchez (cruzado, hasta junio) · Oriol Rey y Toljan (hasta finales de diciembre)</span></div>
+          <div class="player-row"><span class="pname">Málaga</span><span class="pmeta">Lobete (cruzado, hasta abril) · Rafa Garrido (hasta febrero–marzo) · Ochoa (menisco, hasta enero)</span></div>
+          <div class="player-row"><span class="pname">Osasuna</span><span class="pmeta">Aitor Fernández (hasta mediados de diciembre)</span></div>
+          <div class="player-row"><span class="pname">Racing</span><span class="pmeta">Mantilla (cruzado, hasta junio) · Maguette Gueye (hasta mediados de diciembre)</span></div>
+          <div class="player-row"><span class="pname">Rayo</span><span class="pmeta">Luiz Felipe (cruzado, hasta agosto) · Batalla (hasta enero)</span></div>
+          <div class="player-row"><span class="pname">Real Madrid</span><span class="pmeta">Rodrygo (hasta diciembre–enero) · Asencio (hasta diciembre–enero) · Endrick (fuera el 2/12)</span></div>
+          <div class="player-row"><span class="pname">Real Sociedad</span><span class="pmeta">Barrenetxea (hasta mayo) · Odriozola · Yangel Herrera (baja el 2/12)</span></div>
+          <div class="player-row"><span class="pname">Sevilla</span><span class="pmeta">Alfon González (cruzado, hasta julio) · Carmona (hasta junio) · Miguel Sierra (hasta enero)</span></div>
+          <div class="player-row"><span class="pname">Valencia</span><span class="pmeta">Canós y Diego López (hasta diciembre)</span></div>
+          <div class="player-row"><span class="pname">Villarreal</span><span class="pmeta">Diatta (hasta abril) · Saliba (hasta finales de febrero)</span></div>
         </div>
-        <div style="font-size:13px; font-weight:800; color:var(--pitch); margin:16px 0 4px;">Dudas para la jornada 8</div>
+        <div style="font-size:13px; font-weight:800; color:var(--pitch); margin:16px 0 4px;">Dudas para la jornada 15</div>
         <div class="player-list">
-          <div class="player-row"><span class="pname">Atlético</span><span class="pmeta">Grimaldo (sobrecarga muscular; puede descansar)</span></div>
-          <div class="player-row"><span class="pname">Barcelona</span><span class="pmeta">Raphinha (vuelve de Brasil con molestias) · Joan García (menisco)</span></div>
-          <div class="player-row"><span class="pname">Betis</span><span class="pmeta">Ruibal · Bartra (leve)</span></div>
-          <div class="player-row"><span class="pname">Celta</span><span class="pmeta">Aspas · Cáceres · Antañón</span></div>
-          <div class="player-row"><span class="pname">Deportivo</span><span class="pmeta">Eddahchouri · Noé Carrillo</span></div>
-          <div class="player-row"><span class="pname">Elche</span><span class="pmeta">Sangaré · Yago Santiago</span></div>
-          <div class="player-row"><span class="pname">Espanyol</span><span class="pmeta">Jofre Carreras · Javi Hernández (leves)</span></div>
-          <div class="player-row"><span class="pname">Getafe</span><span class="pmeta">Abqar · Satriano · Femenía (leve)</span></div>
-          <div class="player-row"><span class="pname">Levante</span><span class="pmeta">Sotelo · Etta Eyong · Primo</span></div>
-          <div class="player-row"><span class="pname">Málaga</span><span class="pmeta">Cajuste · Murillo · Diarra · Juan Cruz (leve)</span></div>
-          <div class="player-row"><span class="pname">Osasuna</span><span class="pmeta">Iker Muñoz · Rosier · Del Castillo (leves)</span></div>
-          <div class="player-row"><span class="pname">Rayo</span><span class="pmeta">Luiz Felipe · Pedrosa y Balliu (leves)</span></div>
-          <div class="player-row"><span class="pname">Real Madrid</span><span class="pmeta">Mbappé (rodilla, leve) · Valverde (esguince; vuelve a mediados de octubre) · Militão y Konaté (probablemente disponibles)</span></div>
-          <div class="player-row"><span class="pname">Real Sociedad</span><span class="pmeta">Fort · Zubeldia (ya entrena con el grupo)</span></div>
-          <div class="player-row"><span class="pname">Sevilla</span><span class="pmeta">Stassin · Rubén Vargas</span></div>
-          <div class="player-row"><span class="pname">Valencia</span><span class="pmeta">Danjuma, Rioja, Copete, Foulquier, Diakhaby, Tárrega, De Haas, Otorbi</span></div>
-          <div class="player-row"><span class="pname">Villarreal</span><span class="pmeta">Buchanan (contusión con Canadá) · Comesaña (vuelve a mediados de octubre)</span></div>
+          <div class="player-row"><span class="pname">Alavés</span><span class="pmeta">Benavidez · Protesoni</span></div>
+          <div class="player-row"><span class="pname">Athletic</span><span class="pmeta">Sannadi · Berchiche (molestias)</span></div>
+          <div class="player-row"><span class="pname">Barcelona</span><span class="pmeta">Marc Bernal</span></div>
+          <div class="player-row"><span class="pname">Betis</span><span class="pmeta">Lo Celso</span></div>
+          <div class="player-row"><span class="pname">Celta</span><span class="pmeta">Hugo González · Miguel Román · Faye</span></div>
+          <div class="player-row"><span class="pname">Deportivo</span><span class="pmeta">Bright Ede</span></div>
+          <div class="player-row"><span class="pname">Elche</span><span class="pmeta">Yago Santiago · Boayar · Lemar</span></div>
+          <div class="player-row"><span class="pname">Espanyol</span><span class="pmeta">Urko González de Zárate</span></div>
+          <div class="player-row"><span class="pname">Getafe</span><span class="pmeta">Carvajal · Mario Martín</span></div>
+          <div class="player-row"><span class="pname">Levante</span><span class="pmeta">Iván Romero · Ratkov</span></div>
+          <div class="player-row"><span class="pname">Málaga</span><span class="pmeta">Joaquín Muñoz (calambres)</span></div>
+          <div class="player-row"><span class="pname">Osasuna</span><span class="pmeta">Bretones · Yeboah</span></div>
+          <div class="player-row"><span class="pname">Racing</span><span class="pmeta">Andrés Martín</span></div>
+          <div class="player-row"><span class="pname">Real Madrid</span><span class="pmeta">Alexander-Arnold (gripe; disponible según FútbolFantasy) · Mendy</span></div>
+          <div class="player-row"><span class="pname">Real Sociedad</span><span class="pmeta">Zubeldia (enfermedad)</span></div>
+          <div class="player-row"><span class="pname">Sevilla</span><span class="pmeta">Marcão</span></div>
+          <div class="player-row"><span class="pname">Valencia</span><span class="pmeta">Foulquier · Jesús Vázquez</span></div>
+          <div class="player-row"><span class="pname">Villarreal</span><span class="pmeta">Foyth · Akhomach · Renato Veiga</span></div>
         </div>
-        <div class="source-note">Fuentes: <a href="https://www.futbolfantasy.com/laliga/lesionados" target="_blank" rel="noopener">futbolfantasy.com/laliga/lesionados</a> (actualizado el 07/10) contrastado con <a href="https://www.analiticafantasy.com/la-liga/jugadores-lesionados" target="_blank" rel="noopener">analiticafantasy.com</a>. Las dos webs discrepan en algunos plazos (p. ej. Bardghji, Uche, Asencio); no los hemos reconciliado.</div>
+        <div class="source-note">Fuentes: <a href="https://www.futbolfantasy.com/laliga/lesionados" target="_blank" rel="noopener">futbolfantasy.com/laliga/lesionados</a> (actualizado el 01/12) contrastado con <a href="https://www.analiticafantasy.com/la-liga/jugadores-lesionados" target="_blank" rel="noopener">analiticafantasy.com</a>. Las dos webs discrepan en algunos plazos (p. ej. Bardghji, De Jong, Asencio, Rodrygo); no los hemos reconciliado.</div>
       </div>
 
       <div class="card">
-        <h2>🟥 Sancionados para la jornada 8</h2>
-        <div class="sub">Tres casos confirmados; ninguno por ciclo de amarillas.</div>
+        <h2>🟥 Sancionados para la jornada 15</h2>
+        <div class="sub">Tres casos confirmados por ciclo de amarillas (5.ª tarjeta).</div>
         <div class="player-list">
-          <div class="player-row"><span class="pname">Fede Redondo</span><span class="pmeta">Elche</span><span class="ptag danger">Roja directa en J7 · 1 partido</span></div>
-          <div class="player-row"><span class="pname">Dean Huijsen</span><span class="pmeta">Real Madrid</span><span class="ptag danger">Roja directa en J7 · 1 partido</span></div>
-          <div class="player-row"><span class="pname">Orri Steinn Óskarsson</span><span class="pmeta">Real Sociedad</span><span class="ptag danger">Doble amarilla en J7 · 1 partido</span></div>
+          <div class="player-row"><span class="pname">Íñigo Ruiz de Galarreta</span><span class="pmeta">Athletic</span><span class="ptag danger">5.ª amarilla · se pierde el Athletic–Real Madrid</span></div>
+          <div class="player-row"><span class="pname">Sergio Camello</span><span class="pmeta">Rayo Vallecano</span><span class="ptag danger">5.ª amarilla · se pierde el Rayo–Levante</span></div>
+          <div class="player-row"><span class="pname">Guido Rodríguez</span><span class="pmeta">Valencia</span><span class="ptag danger">5.ª amarilla · se pierde el Getafe–Valencia</span></div>
         </div>
-        <div class="source-note">Fuentes: <a href="https://www.futbolfantasy.com/laliga/sancionados" target="_blank" rel="noopener">futbolfantasy.com</a> y <a href="https://www.analiticafantasy.com/la-liga/jugadores-sancionados" target="_blank" rel="noopener">analiticafantasy.com</a> (coinciden).</div>
+        <div class="source-note">Fuentes: <a href="https://www.futbolfantasy.com/laliga/sancionados" target="_blank" rel="noopener">futbolfantasy.com</a> y <a href="https://www.analiticafantasy.com/la-liga/jugadores-sancionados" target="_blank" rel="noopener">analiticafantasy.com</a> (coinciden). <strong>Cumplen sanción el miércoles 2/12</strong> (partidos adelantados de la J23) Pubill (Atlético), Fermín (Barcelona), Bellingham (Real Madrid) y Aramburu (Real Sociedad); solo los da Analítica, sin segunda fuente, y deberían estar disponibles en la J15, aunque algunas previas dudan de Pubill y Aramburu.</div>
       </div>
 
       <div class="card">
         <h2>🟨 Apercibidos (a una tarjeta de la sanción)</h2>
-        <div class="sub">Jugadores con 4 de 5 amarillas: la próxima les cuesta un partido.</div>
+        <div class="sub">Jugadores con 4 de 5 amarillas en las dos fuentes: la próxima les cuesta un partido.</div>
         <div class="player-list">
-          <div class="player-row"><span class="pname">Yassir Zabiri</span><span class="pmeta">Racing</span><span class="ptag warn">4/5 amarillas (J4, J5, J6, J7)</span></div>
-          <div class="player-row"><span class="pname">Pathé Ciss</span><span class="pmeta">Rayo Vallecano</span><span class="ptag warn">4/5 amarillas (J1, J5, J6, J7)</span></div>
+          <div class="player-row"><span class="pname">Alavés</span><span class="pmeta">Abde Rebbach</span></div>
+          <div class="player-row"><span class="pname">Atlético</span><span class="pmeta">Álex Baena</span></div>
+          <div class="player-row"><span class="pname">Deportivo</span><span class="pmeta">Amatucci · Quagliata</span></div>
+          <div class="player-row"><span class="pname">Elche</span><span class="pmeta">Fede Redondo · Gonzalo Villar</span></div>
+          <div class="player-row"><span class="pname">Getafe</span><span class="pmeta">Djené · Mario Martín · Terrats</span></div>
+          <div class="player-row"><span class="pname">Levante</span><span class="pmeta">Mandi · De la Fuente · Requena</span></div>
+          <div class="player-row"><span class="pname">Málaga</span><span class="pmeta">Larrubia</span></div>
+          <div class="player-row"><span class="pname">Osasuna</span><span class="pmeta">Kike Barja · Moncayola</span></div>
+          <div class="player-row"><span class="pname">Racing</span><span class="pmeta">Iñigo Vicente · Pablo Ramón · Zabiri</span></div>
+          <div class="player-row"><span class="pname">Rayo</span><span class="pmeta">Unai López</span></div>
+          <div class="player-row"><span class="pname">Real Madrid</span><span class="pmeta">Konaté</span></div>
+          <div class="player-row"><span class="pname">Real Sociedad</span><span class="pmeta">Yangel Herrera</span></div>
+          <div class="player-row"><span class="pname">Sevilla</span><span class="pmeta">Agoumé · Juan Iglesias</span></div>
+          <div class="player-row"><span class="pname">Valencia</span><span class="pmeta">Maffeo</span></div>
+          <div class="player-row"><span class="pname">Villarreal</span><span class="pmeta">Comesaña · Renato Veiga</span></div>
         </div>
-        <div class="source-note">Fuentes: <a href="https://www.futbolfantasy.com/laliga/apercibidos" target="_blank" rel="noopener">futbolfantasy.com</a> (06/10) y <a href="https://www.analiticafantasy.com/jugadores-apercibidos/liga_la-liga/temporada_2026" target="_blank" rel="noopener">analiticafantasy.com</a>. Una de las bases de datos cuenta 4 amarillas para Isaac (Sevilla), pero ninguna web de apercibidos lo lista, así que no lo incluimos.</div>
+        <div class="source-note">Fuentes: <a href="https://www.futbolfantasy.com/laliga/apercibidos" target="_blank" rel="noopener">futbolfantasy.com</a> (actualizado el 01/12) y <a href="https://www.analiticafantasy.com/jugadores-apercibidos/liga_la-liga/temporada_2026" target="_blank" rel="noopener">analiticafantasy.com</a>. Solo en una fuente, sin confirmar: Chupete (Málaga) y Castrín (Sevilla) en FútbolFantasy; Gerenabarrena (Athletic) e Isaac (Sevilla) en Analítica. Para Baena, Konaté y Yangel Herrera el próximo partido es el del 2/12, así que su situación cambiará después de ese día.</div>
       </div>
 
       <div class="card">
         <h2>⏱️ Minutos jugados por posición</h2>
-        <div class="sub">Minutos acumulados tras la J7. El máximo posible es 630' (7 × 90'); para Levante y Athletic, 540'.</div>
+        <div class="sub">Minutos acumulados tras la J14. Todos los equipos han jugado 14 partidos, así que el máximo posible es 1.260'.</div>
         <div class="player-list">
-          <div class="player-row"><span class="pname">Porteros</span><span class="pmeta">13 con los 630' completos: Valles (Betis), Sivera (Alavés), Radu (Celta), Soria (Getafe), Dmitrovic (Espanyol), Oblak (Atlético), Vlachodimos (Sevilla), Agirrezabala (Racing), Courtois (Real Madrid), Leo Román (Deportivo), Alfonso Herrero (Málaga), Dimitrievski (Valencia) y Dituro (Elche). Detrás: Unai Simón, Ryan y Remiro con 540' y Joan García con 495'.</span></div>
-          <div class="player-row"><span class="pname">Defensas</span><span class="pmeta">630': Juan Iglesias y Suazo (Sevilla), Pathé Ciss y Lejeune (Rayo), Renato Veiga (Villarreal), Ángel Recio (Málaga) y Chust (Elche). Después, Koski (Alavés) 620' y Aramburu (Real Sociedad) 597'.</span></div>
-          <div class="player-row"><span class="pname">Centrocampistas</span><span class="pmeta">Lucien Agoumé (Sevilla) 630' · Pablo Ibáñez (Alavés) 580' · Miguel Román (Celta) 579' (lesionado) · David Larrubia (Málaga) 574' · Gonzalo Villar (Elche) 573'.</span></div>
-          <div class="player-row"><span class="pname">Delanteros</span><span class="pmeta">Mbappé (Real Madrid) 630' · Roberto Fernández (Espanyol) 613' · Lamine Yamal (Barcelona) 581' · Vinícius Jr. (Real Madrid) 565' · Chupe (Málaga) 563'.</span></div>
+          <div class="player-row"><span class="pname">Porteros</span><span class="pmeta">12 con los 1.260' completos: Álvaro Valles (Betis), Radu (Celta), Oblak (Atlético), Sivera (Alavés), Dimitrievski (Valencia), Ryan (Levante), Soria (Getafe), Vlachodimos (Sevilla), Agirrezabala (Racing), Dituro (Elche), Leo Román (Deportivo) y Alfonso Herrero (Málaga).</span></div>
+          <div class="player-row"><span class="pname">Defensas</span><span class="pmeta">Víctor Chust (Elche) 1.260' · Gabriel Suazo (Sevilla) 1.257' · Juan Iglesias (Sevilla) 1.242' · Nahuel Tenaglia (Alavés) 1.215' · Lejeune (Rayo) 1.195'.</span></div>
+          <div class="player-row"><span class="pname">Centrocampistas</span><span class="pmeta">Lucien Agoumé (Sevilla) 1.236' · Pepelu (Valencia) 1.198' · Germán Valera (Elche) 1.159' · Olasagasti (Levante) 1.155' · Javi Guerra (Valencia) 1.153'.</span></div>
+          <div class="player-row"><span class="pname">Delanteros</span><span class="pmeta">Mbappé (Real Madrid) 1.254' · Roberto (Espanyol) 1.227' · Lamine Yamal (Barcelona) 1.175' · Iñigo Vicente (Racing) 1.145' · Ante Budimir (Osasuna) 1.102'.</span></div>
         </div>
-        <div class="source-note">Fuente: estadísticas de <a href="https://www.analiticafantasy.com/biwenger/estadisticas/diario-as" target="_blank" rel="noopener">analiticafantasy.com</a>. Las posiciones son las de esa web (Ciss, por ejemplo, es defensa allí y centrocampista en Biwenger). No hemos podido contrastar los minutos con una segunda fuente.</div>
+        <div class="source-note">Fuente: estadísticas de <a href="https://www.analiticafantasy.com/biwenger/estadisticas/diario-as" target="_blank" rel="noopener">analiticafantasy.com</a>. Las posiciones son las de esa web (Iñigo Vicente, por ejemplo, figura como delantero). La otra web de estadísticas que consultamos (FútbolFantasy) va un partido retrasada, pero sus cifras cuadran con estas menos esa jornada y el ranking coincide.</div>
       </div>
 
       <div class="card">
-        <h2>📋 Posibles alineaciones — jornada 8</h2>
-        <div class="sub">Once probable de cada equipo. Salen de las previas de Comuniate; las dudas y bajas, también de Jornada Perfecta y FutbolFantasy. <em>o</em> = duda entre dos jugadores para el mismo puesto. Los onces se confirman unos 60 minutos antes de cada partido, así que las dudas (Mbappé, Raphinha, Zubeldia, Grimaldo...) se resolverán entonces.</div>
+        <h2>📋 Posibles alineaciones — jornada 15</h2>
+        <div class="sub">Once probable de cada equipo, sacado de las previas de Jornada Perfecta y FútbolFantasy. <em>o</em> = duda entre dos jugadores para el mismo puesto. Damos los nombres sin colocarlos por líneas porque las fuentes no siempre fijan las posiciones. Cuando no hemos podido confirmar un once, lo decimos. Los onces definitivos se publican una hora antes de cada partido. Los cuatro equipos que juegan el 2/12 (Real Sociedad, Real Madrid, Barcelona y Atlético) pueden cambiar tras ese partido.</div>
 
         <div class="lineup-match">
-          <div class="lineup-match-head">Málaga – Espanyol</div>
-          <div class="lineup-match-when">Viernes 09/10, 21:00 · La Rosaleda</div>
-          <div class="lineup-grid">
-            <div class="lineup-team">
-              <h4>Málaga</h4>
-              <div class="xi"><em>Once no confirmado: no se ha podido identificar al portero.</em> Probables de campo: Joaquín Muñoz, Juan Cruz, Larrubia, Pablo Martínez, Dani Lorenzo, Dotor, Ángel Recio, Berrocal, Einar Galilea.</div>
-              <div class="bajas"><strong>Bajas:</strong> Lobete, Ochoa, Murillo, Cajuste; Rafita y Chupe, con la sub-21. Duda: Diarra.</div>
-            </div>
-            <div class="lineup-team">
-              <h4>Espanyol</h4>
-              <div class="xi">Dmitrovic <em>o</em> Fortuño; El Hilali, Unai Núñez, Cabrera, González de Zárate; Edu Expósito, Javi Hernández, Hartman; Calatrava, Roberto Fernández, Zaragoza.</div>
-              <div class="bajas"><strong>Baja:</strong> Kike García. Duda: Jofre Carreras. Sin sancionados.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="lineup-match">
-          <div class="lineup-match-head">Rayo Vallecano – Athletic Club</div>
-          <div class="lineup-match-when">Sábado 10/10, 14:00</div>
-          <div class="lineup-grid">
-            <div class="lineup-team">
-              <h4>Rayo Vallecano</h4>
-              <div class="xi">Audero; Pedrosa <em>o</em> Vertrouwd, Sadick, Lejeune, Ratiu; Pathé Ciss, Unai López; Isi Palazón, De Frutos, Álvaro García; Camello.</div>
-              <div class="bajas"><strong>Baja:</strong> Batalla. Dudas: Luiz Felipe, Nteka. Ciss está apercibido.</div>
-            </div>
-            <div class="lineup-team">
-              <h4>Athletic Club</h4>
-              <div class="xi">Unai Simón; Areso, Yeray, Laporte, Berchiche; Ruiz de Galarreta, Sancet; Berenguer, Robert Navarro, Peio Canales <em>o</em> Gerenabarrena, Williams<em>*</em>.</div>
-              <div class="missing"><em>*</em>La fuente solo pone "Williams"; como Nico es baja, debe de ser Iñaki (deducción nuestra).</div>
-              <div class="bajas"><strong>Bajas:</strong> Nico Williams, Eguíluz.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="lineup-match">
-          <div class="lineup-match-head">Alavés – Atlético de Madrid</div>
-          <div class="lineup-match-when">Sábado 10/10, 16:15</div>
+          <div class="lineup-match-head">Alavés – Espanyol</div>
+          <div class="lineup-match-when">Viernes 04/12, 21:00 · Mendizorroza</div>
           <div class="lineup-grid">
             <div class="lineup-team">
               <h4>Alavés</h4>
-              <div class="xi">Sivera; Tenaglia, Valentini, Ángel Pérez, Jonny; Antonio Blanco, Pablo Ibáñez, Denis Suárez <em>o</em> Aleñá, Rebbach <em>o</em> Yusi; Toni Martínez, Boyé.</div>
-              <div class="bajas"><strong>Bajas:</strong> Garcés, Mikel Rodríguez, Koski.</div>
+              <div class="xi">Sivera; Jonny, Tenaglia, Koski; Ángel Pérez, Antonio Blanco, Pablo Ibáñez, Denis Suárez, Abde Rebbach; Toni Martínez; Boyé <em>o</em> Mariano.</div>
+              <div class="bajas"><strong>Bajas:</strong> Garcés, Mikel Rodríguez, Novoa. Dudas: Benavidez, Protesoni.</div>
             </div>
             <div class="lineup-team">
-              <h4>Atlético de Madrid</h4>
-              <div class="xi">Oblak; Pubill, Cristian Romero, Hancko, Grimaldo <em>(duda)</em>; Giuliano Simeone, Johnny Cardoso, Marcos Llorente, Kang-In Lee; Jonathan David, Baena.</div>
-              <div class="missing">Una previa anterior ponía a Lookman en lugar de Jonathan David.</div>
-              <div class="bajas"><strong>Duda:</strong> Grimaldo (puede descansar).</div>
+              <h4>Espanyol</h4>
+              <div class="xi">Fortuño; El Hilali, Cabrera, Alejandro Santiago; Hartman, Pol Lozano, Expósito; Roberto Fernández, Dolan; Bauzà <em>o</em> Bryan Zaragoza; Riedel <em>o</em> Hinojo.</div>
+              <div class="missing">Una fuente da a Riedel como sancionado y otra no; probablemente está disponible, pero no está confirmado.</div>
+              <div class="bajas"><strong>Bajas:</strong> Calatrava, Kike García. Duda: Urko.</div>
             </div>
           </div>
         </div>
 
         <div class="lineup-match">
-          <div class="lineup-match-head">FC Barcelona – Getafe</div>
-          <div class="lineup-match-when">Sábado 10/10, 18:30</div>
-          <div class="lineup-grid">
-            <div class="lineup-team">
-              <h4>FC Barcelona</h4>
-              <div class="xi">Joan García <em>(duda)</em>; Gerard Martín, Cubarsí, Koundé, Cancelo; Rodri, Pedri, Fermín López; Yamal, Raphinha <em>(duda)</em>, Adeyemi.</div>
-              <div class="missing">Flick rotará bastante: otra previa ve a Xavi Espart de lateral izquierdo y duda con Rodri y Pedri.</div>
-              <div class="bajas"><strong>Bajas:</strong> De Jong, Christensen, Bardghji.</div>
-            </div>
-            <div class="lineup-team">
-              <h4>Getafe</h4>
-              <div class="xi">Soria; Zaid Romero, Djené, Gudelj, Andrés García <em>o</em> Francho, Mojica; Mangala, Terrats, Mario Martín; Ünal, Azón.</div>
-              <div class="missing">Satriano es alternativa a Azón.</div>
-              <div class="bajas"><strong>Bajas:</strong> Femenía, Uche, Juanmi. Dudas: Abqar, Satriano.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="lineup-match">
-          <div class="lineup-match-head">Real Madrid – Villarreal</div>
-          <div class="lineup-match-when">Sábado 10/10, 21:00</div>
-          <div class="lineup-grid">
-            <div class="lineup-team">
-              <h4>Real Madrid</h4>
-              <div class="xi">Courtois; Trent Alexander-Arnold <em>o</em> Dumfries, Rüdiger, Konaté, Cucurella; Tchouaméni, Bellingham, Bernardo Silva; Vinícius, Mbappé <em>(duda)</em>, Arda Güler.</div>
-              <div class="bajas"><strong>Bajas:</strong> Mendy, Asencio, Rodrygo, Valverde; Huijsen (sancionado). Duda: Mbappé; Militão, probablemente disponible.</div>
-            </div>
-            <div class="lineup-team">
-              <h4>Villarreal</h4>
-              <div class="xi">Gulácsi; Cardona, Renato Veiga, Pau Navarro, Freeman; Saliba<em>*</em>, Pape Gueye; Moleiro, Akhomach, Ayoze, Pépé.</div>
-              <div class="missing"><em>*</em>Nombre tal como figura en las fuentes. Otra previa pone a Buchanan en lugar de Pépé.</div>
-              <div class="bajas"><strong>Duda:</strong> Buchanan. Comesaña vuelve a mediados de octubre.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="lineup-match">
-          <div class="lineup-match-head">Elche – Celta de Vigo</div>
-          <div class="lineup-match-when">Domingo 11/10, 14:00</div>
-          <div class="lineup-grid">
-            <div class="lineup-team">
-              <h4>Elche</h4>
-              <div class="xi">Dituro; Rubén Sánchez, Chust, Lomónaco, Bigas; Gonzalo Villar, Morcillo; Lemar <em>o</em> Buonanotte, Roy Revivo, Germán Valera; Fer Niño.</div>
-              <div class="bajas"><strong>Bajas:</strong> Fede Redondo (sancionado), Yago Santiago. Duda: Sangaré.</div>
-            </div>
-            <div class="lineup-team">
-              <h4>Celta de Vigo</h4>
-              <div class="xi">Radu; Javi Rodríguez, Yoel Lago, Javi Rueda, Marcos Alonso; Febas, Ilaix Moriba; Hugo Álvarez, Hugo González, Jutglà; Swedberg.</div>
-              <div class="bajas"><strong>Bajas:</strong> Starfelt, Miguel Román, El-Abdellaoui. Dudas: Cáceres, Aspas, Antañón.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="lineup-match">
-          <div class="lineup-match-head">Real Sociedad – RC Deportivo</div>
-          <div class="lineup-match-when">Domingo 11/10, 16:15</div>
-          <div class="lineup-grid">
-            <div class="lineup-team">
-              <h4>Real Sociedad</h4>
-              <div class="xi">Remiro; Aramburu, Zubeldia <em>(duda)</em>, Jon Martín, Sergio Gómez; Yangel Herrera, Sucic, Carlos Soler; Oyarzabal, Guedes, Ochieng.</div>
-              <div class="missing">Si Zubeldia no llega, entraría Mamadou Sarr.</div>
-              <div class="bajas"><strong>Bajas:</strong> Odriozola; Óskarsson (sancionado). Duda: Fort.</div>
-            </div>
-            <div class="lineup-team">
-              <h4>RC Deportivo</h4>
-              <div class="xi">Leo Román; Quagliata, Ximo Navarro, José Giménez, Villares <em>o</em> Bright Ede; Luismi Cruz, Mario Soriano, Yeremay; Asp Jensen, Nsongo.</div>
-              <div class="missing">Once con 10 nombres: la fuente no fija el 11º (Amatucci, alternativa).</div>
-              <div class="bajas"><strong>Bajas:</strong> Casadó, Aubameyang. Dudas: Eddahchouri, Noé Carrillo.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="lineup-match">
-          <div class="lineup-match-head">Real Betis – Osasuna</div>
-          <div class="lineup-match-when">Domingo 11/10, 18:30</div>
-          <div class="lineup-grid">
-            <div class="lineup-team">
-              <h4>Real Betis</h4>
-              <div class="xi">Valles; Bellerín, Natan, Diego Llorente, Fran García; Bernal <em>o</em> Marc Roca; Isco, Fornals; Antony, Abde; Cucho.</div>
-              <div class="bajas"><strong>Bajas:</strong> Junior Firpo, Ruibal. Bartra ya entrena, pero Llorente será titular.</div>
-            </div>
-            <div class="lineup-team">
-              <h4>Osasuna</h4>
-              <div class="xi">Aitor Fernández; Arguibide, Catena, Unai Santos, Diego Rico <em>o</em> Bretones; Moncayola, Osambela; Kike Barja, Iker Muñoz, Rubén García; Budimir.</div>
-              <div class="bajas"><strong>Bajas:</strong> Herrando, Raúl Moro. Dudas: Iker Muñoz, Rosier.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="lineup-match">
-          <div class="lineup-match-head">Racing de Santander – Valencia</div>
-          <div class="lineup-match-when">Domingo 11/10, 21:00</div>
+          <div class="lineup-match-head">Racing de Santander – RC Deportivo</div>
+          <div class="lineup-match-when">Sábado 05/12, 14:00 · El Sardinero</div>
           <div class="lineup-grid">
             <div class="lineup-team">
               <h4>Racing de Santander</h4>
-              <div class="xi">Agirrezabala; Belocian, Pablo Ramón <em>o</em> Pedro Felipe, Pablo García, Mantilla; Iván Martín, Jorge Salinas; Íñigo Vicente, Zabiri, Canales, Prati.</div>
-              <div class="missing">La zaga central es la gran duda. Zabiri está apercibido.</div>
-              <div class="bajas"><strong>Duda:</strong> Eriksson (hombro).</div>
+              <div class="xi">Agirrezabala; Belocian, Pedro Felipe, Pablo Ramón; Jorge Salinas, Iván Martín, Sergio Canales, Iñigo Vicente; Zabiri; Iker Luque <em>o</em> Pablo García; Prati <em>o</em> Almeida.</div>
+              <div class="bajas"><strong>Bajas:</strong> Mantilla, Maguette Gueye. Duda: Andrés Martín.</div>
             </div>
             <div class="lineup-team">
-              <h4>Valencia</h4>
-              <div class="xi">Dimitrievski; Maffeo, César Tárrega, De Haas, Gayà; Guido Rodríguez, Javi Guerra; Mayol, Pepelu, Danjuma; Hugo Duro.</div>
-              <div class="bajas"><strong>Bajas:</strong> Canós, Sadiq, Diego López. Muchas dudas: Danjuma, Tárrega, Rioja, Copete, Foulquier, Diakhaby, Otorbi.</div>
+              <h4>RC Deportivo</h4>
+              <div class="xi">Leo Román; Altimira, Loureiro, Giménez, Quagliata; Amatucci, Casadó; Yeremay, Nsongo; Aubameyang; Mario Soriano <em>o</em> Mella <em>o</em> Luismi Cruz.</div>
+              <div class="bajas"><strong>Duda:</strong> Bright Ede. Sin sancionados.</div>
             </div>
           </div>
         </div>
 
         <div class="lineup-match">
-          <div class="lineup-match-head">Levante – Sevilla</div>
-          <div class="lineup-match-when">Lunes 12/10, 21:00</div>
+          <div class="lineup-match-head">Rayo Vallecano – Levante</div>
+          <div class="lineup-match-when">Sábado 05/12, 16:15 · Vallecas</div>
           <div class="lineup-grid">
             <div class="lineup-team">
-              <h4>Levante</h4>
-              <div class="xi">Ryan; Toljan, Mandi, Adrián de la Fuente, Manu Sánchez; Oriol Rey, Olasagasti; Bardeli, Brugué, Thiago Fernández; Iván Romero.</div>
-              <div class="missing">Once sin confirmar: la fuente da los 11 nombres, pero no hemos podido verificar en qué puesto juega cada uno.</div>
-              <div class="bajas"><strong>Bajas:</strong> Sotelo, Primo. Duda: Etta Eyong.</div>
+              <h4>Rayo Vallecano</h4>
+              <div class="xi">Audero; Ratiu, Lejeune, Pedrosa; Pathé Ciss, Unai López; Isi Palazón, Álvaro García, De Frutos; Bouaré; Nteka <em>o</em> Alemão.</div>
+              <div class="bajas"><strong>Bajas:</strong> Luiz Felipe, Batalla. Sancionado: Camello.</div>
             </div>
             <div class="lineup-team">
-              <h4>Sevilla</h4>
-              <div class="xi">Vlachodimos; Juan Iglesias, Kike Salas, Miguel Sierra, Suazo; Agoumé, Fofana; Kochorashvili, Félix Correia, Castrín; Robbie Ure.</div>
-              <div class="bajas"><strong>Baja:</strong> Marcão. Dudas: Stassin, Fran González. Vuelve Rubén Vargas.</div>
+              <h4>Levante</h4>
+              <div class="xi">Ryan; Marc Santos <em>o</em> Ndukwe, Mandi, De la Fuente, Requena; Olasagasti, Thiago Fernández, N. Pérez; Brugué <em>o</em> Víctor García, Iván Romero, Bardeli.</div>
+              <div class="bajas"><strong>Bajas:</strong> Toljan, Manu Sánchez, Oriol Rey. Dudas: Ratkov, Iván Romero.</div>
             </div>
           </div>
         </div>
 
-        <div class="source-note">Fuentes: <a href="https://www.comuniate.com/noticias/38150/alineaciones-probables-de-la-jornada-8-de-laliga" target="_blank" rel="noopener">comuniate.com — alineaciones J8</a> (y sus páginas por equipo), <a href="https://www.jornadaperfecta.com/onces-posibles" target="_blank" rel="noopener">jornadaperfecta.com/onces-posibles</a> y <a href="https://www.futbolfantasy.com/laliga/posibles-alineaciones" target="_blank" rel="noopener">futbolfantasy.com</a>. Las páginas de equipo de Comuniate a veces colocan mal las posiciones, por eso damos los nombres y marcamos las dudas.</div>
+        <div class="lineup-match">
+          <div class="lineup-match-head">Villarreal – Real Sociedad</div>
+          <div class="lineup-match-when">Sábado 05/12, 18:30 · La Cerámica</div>
+          <div class="lineup-grid">
+            <div class="lineup-team">
+              <h4>Villarreal</h4>
+              <div class="xi">Gulácsi; Freeman, Logan Costa, Carlos Romero, Pau Navarro; Comesaña, Pape Gueye, Moleiro; Mikautadze; Buchanan <em>o</em> Pépé; Maciá <em>u</em> Oluwaseyi.</div>
+              <div class="missing">Una fuente deja un hueco sin definir entre Moleiro y Renato Veiga.</div>
+              <div class="bajas"><strong>Bajas:</strong> Diatta, Saliba. Dudas: Foyth, Akhomach, Renato Veiga.</div>
+            </div>
+            <div class="lineup-team">
+              <h4>Real Sociedad</h4>
+              <div class="xi">Remiro; Aramburu<em>*</em>, Jon Martín, Mamadou Sarr, Sergio Gómez <em>o</em> Aihen; Gorrotxategi <em>o</em> Turrientes, Soler, Sucic; Oyarzabal, Guedes; Óskarsson <em>o</em> Kubo.</div>
+              <div class="missing"><em>*</em>Dos previas lo dan como sancionado; otra dice que cumple el 2/12 y llega. Si no llega, el relevo sería Héctor Fort.</div>
+              <div class="bajas"><strong>Bajas:</strong> Odriozola, Yangel Herrera, Barrenetxea. Duda: Zubeldia (enfermedad).</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lineup-match">
+          <div class="lineup-match-head">FC Barcelona – Celta de Vigo</div>
+          <div class="lineup-match-when">Sábado 05/12, 21:00 · Camp Nou</div>
+          <div class="lineup-grid">
+            <div class="lineup-team">
+              <h4>FC Barcelona</h4>
+              <div class="xi">Joan García; Christensen, Cubarsí, Koundé; Pedri <em>o</em> Gavi; Rodri <em>o</em> Marc Bernal; Balde <em>o</em> Cancelo; Raphinha <em>o</em> Gabriel Jesús; Adeyemi, Fermín, Yamal.</div>
+              <div class="missing">Fermín cumple su sanción el 2/12, así que probablemente está disponible.</div>
+              <div class="bajas"><strong>Bajas:</strong> De Jong, Espart, Bardghji. Duda: Marc Bernal.</div>
+            </div>
+            <div class="lineup-team">
+              <h4>Celta de Vigo</h4>
+              <div class="xi">Radu; Marcos Alonso, Lago, Javi Rodríguez, Galán; Rueda <em>o</em> Carreira, Ilaix Moriba, Febas; Hugo Álvarez, Swedberg, Jutglà.</div>
+              <div class="bajas"><strong>Bajas o dudas:</strong> Hugo González, Miguel Román, Faye.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lineup-match">
+          <div class="lineup-match-head">Osasuna – Elche</div>
+          <div class="lineup-match-when">Domingo 06/12, 14:00 · El Sadar</div>
+          <div class="lineup-grid">
+            <div class="lineup-team">
+              <h4>Osasuna</h4>
+              <div class="xi">Sergio Herrera; Rosier, Boyomo, Catena, Diego Rico; Moncayola, Rubén García, Moi Gómez, Aimar Oroz; Raúl Moro <em>o</em> Herrando; Budimir.</div>
+              <div class="bajas"><strong>Baja:</strong> Aitor Fernández. Dudas: Bretones, Yeboah.</div>
+            </div>
+            <div class="lineup-team">
+              <h4>Elche</h4>
+              <div class="xi">Dituro; Germán Valera, Chust, Cepeda; Morcillo, Villar, Sangaré, Redondo, Revivo, Martim Neto; Fer Niño.</div>
+              <div class="bajas"><strong>Baja:</strong> Rubén Sánchez. Dudas: Lemar, Yago Santiago, Boayar.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lineup-match">
+          <div class="lineup-match-head">Athletic Club – Real Madrid</div>
+          <div class="lineup-match-when">Domingo 06/12, 16:15 · San Mamés</div>
+          <div class="lineup-grid">
+            <div class="lineup-team">
+              <h4>Athletic Club</h4>
+              <div class="xi">Unai Simón; Berchiche, Laporte, Iñaki Williams, Nico Williams, Sancet, Berenguer, Rincón, Peio Canales, Gerenabarrena; Aitor Paredes <em>o</em> Yeray.</div>
+              <div class="missing">Posiciones sin confirmar.</div>
+              <div class="bajas"><strong>Bajas:</strong> Guruzeta, Egiluz. Sancionado: Ruiz de Galarreta. Duda: Sannadi.</div>
+            </div>
+            <div class="lineup-team">
+              <h4>Real Madrid</h4>
+              <div class="xi"><em>Once de la J15 no confirmado:</em> las previas todavía muestran el del partido del 2/12 ante la Real Sociedad. Solo como referencia de ese partido: Courtois; Cucurella, Huijsen, Konaté; Camavinga <em>o</em> Tchouaméni; Bernardo Silva, Valverde, Güler, Diomande; Vinícius, Mbappé.</div>
+              <div class="missing">Una ficha desactualizada de otra web da a Huijsen como sancionado, pero ninguna otra fuente lo confirma.</div>
+              <div class="bajas"><strong>Bajas:</strong> Rodrygo, Endrick, Asencio. Bellingham cumple su sanción el 2/12. Dudas: Alexander-Arnold, Mendy.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lineup-match">
+          <div class="lineup-match-head">Getafe – Valencia</div>
+          <div class="lineup-match-when">Domingo 06/12, 18:30 · Coliseum</div>
+          <div class="lineup-grid">
+            <div class="lineup-team">
+              <h4>Getafe</h4>
+              <div class="xi">Soria; Zaid Romero, Djené, Mojica, Gudelj; Mangala, Terrats; Boselli, Ünal; Satriano <em>o</em> Azón; Andrés García <em>o</em> Femenía.</div>
+              <div class="bajas"><strong>Bajas:</strong> Juanmi, Uche. Dudas: Carvajal, Mario Martín.</div>
+            </div>
+            <div class="lineup-team">
+              <h4>Valencia</h4>
+              <div class="xi">Dimitrievski; Arnau Martínez, Copete, Tárrega, Gayà; Pepelu, Rioja, Javi Guerra; Hugo Duro; Sadiq <em>o</em> Mayol; Otorbi <em>o</em> Danjuma.</div>
+              <div class="bajas"><strong>Bajas:</strong> Canós, Diego López. Sancionado: Guido Rodríguez. Dudas: Jesús Vázquez, Foulquier.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lineup-match">
+          <div class="lineup-match-head">Atlético de Madrid – Real Betis</div>
+          <div class="lineup-match-when">Domingo 06/12, 21:00 · Metropolitano</div>
+          <div class="lineup-grid">
+            <div class="lineup-team">
+              <h4>Atlético de Madrid</h4>
+              <div class="xi">Oblak; Pubill<em>*</em>, Hancko, Grimaldo; Johnny Cardoso, Koke, Pablo Barrios; Marcos Llorente, Giuliano Simeone, Julián Álvarez, Baena.</div>
+              <div class="missing"><em>*</em>Una previa lo da como sancionado por acumulación de amarillas, pero otra fuente dice que cumple el 2/12 y no sale en la lista de sancionados de la J15.</div>
+              <div class="bajas"><strong>Bajas:</strong> Sørloth, Lookman. Duda: Cristian Romero.</div>
+            </div>
+            <div class="lineup-team">
+              <h4>Real Betis</h4>
+              <div class="xi">Valles; Bellerín, Bartra, Natan, Fran García; Marc Roca, Fornals, Isco; Antony, Ez Abde, Cucho.</div>
+              <div class="bajas"><strong>Duda:</strong> Lo Celso. Ceballos, disponible.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lineup-match">
+          <div class="lineup-match-head">Sevilla – Málaga</div>
+          <div class="lineup-match-when">Lunes 07/12, 21:00 · Sánchez-Pizjuán</div>
+          <div class="lineup-grid">
+            <div class="lineup-team">
+              <h4>Sevilla</h4>
+              <div class="xi">Vlachodimos; Iglesias, Kike Salas, Suazo; Fofana, Agoumé, Castrín, Guridi; Félix Correia, Rubén Vargas, Stassin.</div>
+              <div class="missing">Solo hemos podido contrastarlo con una fuente.</div>
+              <div class="bajas"><strong>Bajas:</strong> Alfon González, Carmona, Miguel Sierra. Duda: Marcão.</div>
+            </div>
+            <div class="lineup-team">
+              <h4>Málaga</h4>
+              <div class="xi"><em>Once no confirmado.</em> Seguros según FútbolFantasy: Alfonso Herrero, Adrián Niño, Ángel Recio, Larrubia, Murillo, Carlos Puga. Para las otras 5 plazas hay 8 nombres al 50%: Izan Merino, Chupete, Pablo Martínez, Cajuste, Joaquín Muñoz, Carlos Dotor, José Salinas, Dani Lorenzo.</div>
+              <div class="bajas"><strong>Bajas:</strong> Lobete, Rafa Garrido, Ochoa. Duda: Joaquín Muñoz.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="source-note">Fuentes: <a href="https://www.jornadaperfecta.com/blog/alineaciones-probables-j15-laliga-26-27/" target="_blank" rel="noopener">jornadaperfecta.com — alineaciones J15</a> y sus fichas por partido, <a href="https://www.futbolfantasy.com/laliga/equipos/barcelona" target="_blank" rel="noopener">futbolfantasy.com</a> (páginas por equipo) y <a href="https://www.comuniate.com/alineaciones/comunio" target="_blank" rel="noopener">comuniate.com</a>. Calendario oficial en <a href="https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15" target="_blank" rel="noopener">laliga.com</a>.</div>
       </div>
 
     </section>
@@ -1059,11 +1079,20 @@ const FIREBASE_CONFIG = {
 
   // Normaliza documentos de "payments" antiguos (formato v1/v2, o con el campo
   // "confirmed" de antes de quitar ese paso) al formato actual: solo importe.
+  // "history" es el histórico de ingresos: [{at: fecha ISO, delta: importe (+ o −)}].
+  // Los importes anotados antes de existir el histórico no tienen fecha (se
+  // muestran aparte como "Anterior al registro").
+  function normalizeHistory(h){
+    if(!Array.isArray(h)) return [];
+    return h.filter(function(e){ return e && e.at && isFinite(Number(e.delta)) && Number(e.delta) !== 0; })
+            .map(function(e){ return {at: String(e.at), delta: Number(e.delta)}; });
+  }
   function normalizePayment(p){
     p = p || {};
-    if(p.amount != null) return {amount: Number(p.amount) || 0};
+    var history = normalizeHistory(p.history);
+    if(p.amount != null) return {amount: Number(p.amount) || 0, history: history};
     var amount = (Number(p.v1)||0) + (Number(p.v2)||0);
-    return {amount:amount};
+    return {amount:amount, history: history};
   }
   function normalizePayments(raw){
     var out = {};
@@ -1250,6 +1279,38 @@ const FIREBASE_CONFIG = {
     noteEl.innerHTML = usingFallback
       ? '<div class="offline-note">Esta vista usa datos de ejemplo porque Firebase todavía no está configurado (o no se pudo conectar). Sigue el README para conectar tu proyecto — hasta entonces, lo que hagas en el panel Admin no se guardará para los demás.</div>'
       : "";
+  }
+
+  // ---------- histórico de Bizum (fecha en la que se anotó cada ingreso) ----------
+  function renderBizumHistory(){
+    var body = document.querySelector("#tbl-bizum-hist tbody");
+    if(!body) return;
+    var rows = [];
+    var undated = [];
+    TEAMS.forEach(function(t){
+      var p = paymentsState[t.slug] || {amount:0};
+      var hist = normalizeHistory(p.history);
+      var sum = 0;
+      hist.forEach(function(e){
+        sum += e.delta;
+        rows.push({t:t, at:e.at, ts:new Date(e.at).getTime(), delta:e.delta});
+      });
+      var rest = Math.round(((Number(p.amount)||0) - sum)*100)/100;
+      if(Math.abs(rest) > 0.001) undated.push({t:t, delta:rest});
+    });
+    rows.sort(function(a,b){ return b.ts - a.ts; });
+    function teamCell(t){ return '<div class="team-cell"><span class="dot" style="background:'+t.color+'"></span>'+t.name+'</div>'; }
+    function amountCell(d){ return '<td class="num '+(d<0?'pend-due':'pend-ok')+'">'+(d<0?'−':'+')+euros(Math.abs(d))+'</td>'; }
+    var html = rows.map(function(r){
+      var d = new Date(r.at);
+      var when = isNaN(r.ts) ? "–" : d.toLocaleDateString("es-ES", {day:"2-digit", month:"2-digit", year:"numeric"}) + " · " + d.toLocaleTimeString("es-ES", {hour:"2-digit", minute:"2-digit"});
+      return '<tr><td>'+when+'</td><td>'+teamCell(r.t)+'</td>'+amountCell(r.delta)+'</tr>';
+    }).join("");
+    html += undated.map(function(u){
+      return '<tr><td style="color:var(--muted);">Anterior al registro (sin fecha)</td><td>'+teamCell(u.t)+'</td>'+amountCell(u.delta)+'</tr>';
+    }).join("");
+    if(!html) html = '<tr><td colspan="3" style="color:var(--muted);">Todavía no hay Bizum anotados.</td></tr>';
+    body.innerHTML = html;
   }
 
   // ---------- pestaña Gráficas (líneas, evolución acumulada y por jornada) ----------
@@ -1667,8 +1728,12 @@ const FIREBASE_CONFIG = {
     TEAMS.forEach(function(t){
       var add = parseFloat(document.getElementById("pay-add-"+t.slug).value) || 0;
       var prev = paymentsState[t.slug] || {amount:0};
-      var amount = Math.max(0, (Number(prev.amount)||0) + add);
-      var doc = {amount: amount};
+      var prevAmount = Number(prev.amount)||0;
+      var amount = Math.max(0, prevAmount + add);
+      var history = normalizeHistory(prev.history);
+      var delta = Math.round((amount - prevAmount)*100)/100; // lo realmente aplicado (el acumulado nunca baja de 0)
+      if(delta !== 0) history = history.concat([{at: new Date().toISOString(), delta: delta}]);
+      var doc = {amount: amount, history: history};
       paymentsState[t.slug] = doc; // refleja el cambio ya mismo, aunque tarde en llegar el snapshot
       if(db){
         writes.push(db.doc("payments/"+t.slug).set(doc));
@@ -2052,6 +2117,7 @@ const FIREBASE_CONFIG = {
   function renderAllLive(){
     renderHeader();
     renderResumen();
+    renderBizumHistory();
     renderGraficas();
     renderJornadaGrids();
     renderJornadaDetail();
